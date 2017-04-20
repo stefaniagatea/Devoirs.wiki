@@ -4,4 +4,10 @@ Il s'agit d'un cas particulier de chiffrement par substitution monoalphabétique
 Le chiffrement de César a pu être utilisé comme élément d'une méthode plus complexe, comme le chiffre de Vigenère. Seul, il n'offre aucune sécurité de communication, à cause du très faible nombre de clés, ce qui permet d'essayer systématiquement celles-ci quand la méthode de chiffrement est connue, mais aussi parce que, comme tout encodage par substitution monoalphabétique, il peut être très rapidement « cassé » par analyse de fréquences (certaines lettres apparaissent beaucoup plus souvent que les autres dans une langue naturelle).
 
 
-Afin de 
+Afin de démarrer le programme, écrivez dans le terminal:
+python -m server.py
+
+Pour ouvrir la page html: http://localhost:8000
+
+Pour trouver plusieurs informations, consultez:
+https://fr.wikipedia.org/wiki/Chiffrement_par_d%C3%A9calage
